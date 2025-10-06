@@ -105,12 +105,14 @@
 
         background-color: darkolivegreen;
     }
-}
-
-@media (max-width: 200px) {
 
     .children:nth-child(2n) {
 
         background-color:lightseagreen;
+    }
+
+    .children:nth-child(3n) {
+
+        background-color:darkmagenta;
     }
 }
